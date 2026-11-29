@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/the0jhaji/DSA/tree/master/0001-two-sum) |
 | [0031-next-permutation](https://github.com/the0jhaji/DSA/tree/master/0031-next-permutation) |
 | [0078-subsets](https://github.com/the0jhaji/DSA/tree/master/0078-subsets) |
 | [0485-max-consecutive-ones](https://github.com/the0jhaji/DSA/tree/master/0485-max-consecutive-ones) |
@@ -116,6 +117,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/the0jhaji/DSA/tree/master/0001-two-sum) |
 | [3934-smallest-unique-subarray](https://github.com/the0jhaji/DSA/tree/master/3934-smallest-unique-subarray) |
 ## Rolling Hash
 |  |
