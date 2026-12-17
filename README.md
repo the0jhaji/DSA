@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/the0jhaji/DSA/tree/master/0001-two-sum) |
 | [0031-next-permutation](https://github.com/the0jhaji/DSA/tree/master/0031-next-permutation) |
+| [0041-first-missing-positive](https://github.com/the0jhaji/DSA/tree/master/0041-first-missing-positive) |
 | [0078-subsets](https://github.com/the0jhaji/DSA/tree/master/0078-subsets) |
 | [0485-max-consecutive-ones](https://github.com/the0jhaji/DSA/tree/master/0485-max-consecutive-ones) |
 | [1202-smallest-string-with-swaps](https://github.com/the0jhaji/DSA/tree/master/1202-smallest-string-with-swaps) |
@@ -123,6 +124,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/the0jhaji/DSA/tree/master/0001-two-sum) |
+| [0041-first-missing-positive](https://github.com/the0jhaji/DSA/tree/master/0041-first-missing-positive) |
 | [1202-smallest-string-with-swaps](https://github.com/the0jhaji/DSA/tree/master/1202-smallest-string-with-swaps) |
 | [3934-smallest-unique-subarray](https://github.com/the0jhaji/DSA/tree/master/3934-smallest-unique-subarray) |
 ## Rolling Hash
